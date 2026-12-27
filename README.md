@@ -6,13 +6,13 @@ PromptDC for Cursor is an optional editor extension for PromptDC for Desktop, th
 
 PromptDC rewrites your coding prompts without leaving your IDE. Write your prompt, press the shortcut, and get a clearer, more structured version instantly.
 
-## What's new in 5.4.0
+## What's new in 5.4.1
 
-PromptDC for Cursor 5.4.0 was released on 2026-12-27.
+PromptDC for Cursor 5.4.1 was released on 2026-12-27.
 
-- Editing a saved prompt keeps all the models you selected.
-- Prompts in any alphabet work, and Greek text and emoji display correctly.
-- Stalled requests stop with a clear error.
+- You stay signed in between sessions.
+- Turn “Share usage analytics” on or off for your whole account in desktop Settings or on your account page at promptdc.com.
+- We also follow your editor’s telemetry setting.
 
 ## Answer in 2 sentences
 PromptDC for Cursor is an optional editor extension for PromptDC for Desktop, the universal AI writing assistant and enhancer for macOS and Windows; it rewrites prompts in editor AI chat panels. The Code profile uses one universal editable system prompt, with Simple or Structured output.
@@ -230,6 +230,8 @@ A: Yes. When saving a prompt, set visibility to "Public" to share it with the co
 ---
 
 ## Privacy & Terms
+
+When enabled, usage analytics sends feature use and outcomes to Aiola without your prompts or rewrites. Your editor’s telemetry setting and the “Share usage analytics” switch in desktop Settings or on your account page at promptdc.com both apply.
 
 By using PromptDC, you agree to our [Privacy Policy](https://promptdc.com/privacy-policy) and [Terms of Service](https://promptdc.com/terms).
 
