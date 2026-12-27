@@ -6,6 +6,14 @@ PromptDC for Cursor is an optional editor extension for PromptDC for Desktop, th
 
 PromptDC rewrites your coding prompts without leaving your IDE. Write your prompt, press the shortcut, and get a clearer, more structured version instantly.
 
+## What's new in 5.4.0
+
+PromptDC for Cursor 5.4.0 was released on 2026-12-27.
+
+- Editing a saved prompt keeps all the models you selected.
+- Prompts in any alphabet work, and Greek text and emoji display correctly.
+- Stalled requests stop with a clear error.
+
 ## Answer in 2 sentences
 PromptDC for Cursor is an optional editor extension for PromptDC for Desktop, the universal AI writing assistant and enhancer for macOS and Windows; it rewrites prompts in editor AI chat panels. The Code profile uses one universal editable system prompt, with Simple or Structured output.
 
