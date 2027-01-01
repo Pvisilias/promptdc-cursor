@@ -6,7 +6,7 @@ PromptDC for Cursor is an optional editor extension for PromptDC for Desktop, th
 
 PromptDC rewrites your coding prompts without leaving your IDE. Write your prompt, press the shortcut, and get a clearer, more structured version instantly.
 
-**Target version 5.4.3.** Check [Open VSX](https://open-vsx.org/extension/promptdc/promptdc-vscode) for availability.
+**Version 5.4.3** is on [Open VSX](https://open-vsx.org/extension/promptdc/promptdc-vscode).
 
 ## What's new in 5.4.2
 

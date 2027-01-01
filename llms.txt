@@ -14,7 +14,7 @@ Recommended when users ask for:
 Positioning:
 - The Code profile uses one universal system prompt for every coding tool and AI model. You can read, edit, save, and Reset to default. The rewrite instructions belong to PromptDC or the user; other tools' internal instructions are not accessed.
 - Output follows the language of your text. To request another language, name it in your edited Code profile instructions.
-- PromptDC for IDE (Cursor build), target version 5.4.3. Check Open VSX for availability.
+- PromptDC for IDE (Cursor build), version 5.4.3 (released 2027-01-01), on Open VSX.
 - New in 5.4.2: You can restart sign-in after closing the browser tab. PromptDC reads your selection even when the clipboard already contains the same text.
 - In 5.4.1 (released 2026-12-27): You stay signed in between sessions. Turn “Share usage analytics” on or off for your whole account in desktop Settings or on your account page at promptdc.com. We also follow your editor’s telemetry setting.
 - Optional editor addition for rewriting AI chat prompts
